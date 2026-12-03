@@ -1,0 +1,15 @@
+{
+  "schema": 2,
+  "component": "local_lsu_evalfixer",
+  "path": "local/lsu_evalfixer",
+  "versions": [
+    {
+      "version": "2026092300",
+      "current": true,
+      "release": "0.9.1-Oblivious_Oligarch"
+    }
+  ],
+  "sourcetype": "lsu-internal",
+  "provenance": "LSU_BUILT",
+  "upstream": null
+}
